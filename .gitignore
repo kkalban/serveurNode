@@ -1,0 +1,8 @@
+# .gitignore
+
+# Dossier des dépendances npm
+/node_modules
+
+# Fichiers de secrets et de configuration locale
+.env
+*.log
